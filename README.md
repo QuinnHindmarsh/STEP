@@ -1,4 +1,4 @@
-# JAQR — Silent R Language (Step)
+# JAQR — Silent R Language (aka Step)
 
 JAQR is a statically typed, C-like language that compiles to C++20. It supports
 functions, arrays, structs and a `step` system for changing state while checking
